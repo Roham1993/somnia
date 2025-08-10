@@ -1,1 +1,1 @@
-# somnia
+# somnia is the best testnet
